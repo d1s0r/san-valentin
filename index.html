@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+    <title>Para Jocelyn 💖</title>
+    <meta name="description" content="Una galaxia eterna para Jocelyn 💘">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Three.js legacy non-module build + OrbitControls -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+</head>
+
+<body>
+    <canvas id="galaxy-canvas"></canvas>
+    <canvas id="fx" style="position:fixed;inset:0;pointer-events:none;z-index:10;"></canvas>
+
+    <div class="pill">Te Amo Jocelyn 💛</div>
+
+    <div class="player-container">
+        <div class="player">
+            <button id="playBtn" class="control-btn">▶</button>
+            <div class="track-info">
+                <span class="track-name">Nuestra Canción Especial ✨</span>
+                <span class="track-details">Presiona play para empezar</span>
+            </div>
+            <input type="file" id="pickFile" accept="audio/*">
+            <button id="pickBtn" class="secondary-btn">Elegir MP3</button>
+            <audio id="audio" preload="none">
+                <source src="assets/Ed Sheeran - Perfect.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+    </div>
+
+    <div id="err" class="error-toast"></div>
+
+    <div class="floating-hearts" id="hearts-container"></div>
+
+    <!-- Main Logic -->
+    <script src="main.js"></script>
+</body>
+
+</html>
